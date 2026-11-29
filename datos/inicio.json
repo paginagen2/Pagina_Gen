@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-11-28",
-  "generadoEn": "2026-11-28T11:36:48.550Z",
+  "fechaGeneracion": "2026-11-29",
+  "generadoEn": "2026-11-29T11:46:26.046Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1795837027071",
-    "titulo": "ALEJARSE DEL MAL",
-    "fecha": "28/11/2026",
+    "id": "pasapalabra_1795927040892",
+    "titulo": "PREPARAR EL CORAZÓN PARA ACOGER",
+    "fecha": "29/11/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1777043222062",
-    "titulo": "Dar gloria a Dios",
+    "id": "meditacion_1777044044877",
+    "titulo": "Dios lo sabe",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
