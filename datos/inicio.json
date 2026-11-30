@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-11-29",
-  "generadoEn": "2026-11-29T11:46:26.046Z",
+  "fechaGeneracion": "2026-11-30",
+  "generadoEn": "2026-11-30T13:21:26.214Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1795927040892",
-    "titulo": "PREPARAR EL CORAZÓN PARA ACOGER",
-    "fecha": "29/11/2026",
+    "id": "pasapalabra_1796012245728",
+    "titulo": "TOMAR DECISIONES VALIENTES",
+    "fecha": "30/11/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1777044044877",
-    "titulo": "Dios lo sabe",
+    "id": "meditaciones_1777052935085_8dntsigvv",
+    "titulo": "Ve más lejos",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
