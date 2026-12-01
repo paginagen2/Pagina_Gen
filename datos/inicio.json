@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-11-30",
-  "generadoEn": "2026-11-30T13:21:26.214Z",
+  "fechaGeneracion": "2026-12-01",
+  "generadoEn": "2026-12-01T20:49:24.017Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,21 +13,21 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1796012245728",
-    "titulo": "TOMAR DECISIONES VALIENTES",
-    "fecha": "30/11/2026",
+    "id": "pasapalabra_1796088820319",
+    "titulo": "IR MÁS ALLÁ DE LAS APARIENCIAS",
+    "fecha": "01/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditaciones_1777052935085_8dntsigvv",
-    "titulo": "Ve más lejos",
+    "id": "meditacion_1777043238879",
+    "titulo": "No analicemos",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
-    "id": "pdv_2026_11",
-    "mes": "Noviembre 2026",
-    "cita": "Tengan valor: yo he vencido al mundo.",
-    "href": "pdv/pdv.html?id=pdv_2026_11"
+    "id": "pdv_2026_12",
+    "mes": "Diciembre 2026",
+    "cita": "Preparen el camino del Señor, allanen sus senderos",
+    "href": "pdv/pdv.html?id=pdv_2026_12"
   },
   "canal": null,
   "novedades": []
