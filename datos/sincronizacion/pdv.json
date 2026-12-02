@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "collection": "pdv",
-  "revision": "57a66368240d9260",
-  "generatedAt": "2026-11-01T13:06:45.842Z",
+  "revision": "f976748bb9c1ce56",
+  "generatedAt": "2026-12-02T11:13:19.188Z",
   "items": [
     {
       "id": "pdv_2026_06",
@@ -620,6 +620,123 @@
       "fechaPublicacion": {
         "_seconds": 1793533186,
         "_nanoseconds": 349000000
+      }
+    },
+    {
+      "id": "pdv_2026_12",
+      "version": 2,
+      "slug": "pdv_2026_12",
+      "mes": "Diciembre 2026",
+      "periodo": "2026-12-01",
+      "citaPrincipal": "Preparen el camino del Señor, allanen sus senderos",
+      "citaReferencia": "Mc 1, 3",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El Evangelio de Marcos se abre con esta cita del profeta Isaías (Is 40, 3). El evangelista la aplica a Juan Bautista incluso antes de que aparezca en escena, como si dijera que la profecía precede y en cierto modo supera al profeta mismo. De hecho, por su naturaleza, el mensaje profético excede a quien lo transmite, no se limita a cumplirse una vez, sino que trasciende su contexto original y atraviesa los siglos, hasta llegar a cada uno de nosotros para desvelarnos algo del misterio de Dios: Él es quien toma la iniciativa para hacerse presente en nuestra vida.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También hoy, el Señor viene a nuestro encuentro: Él es la Palabra que se realiza por nosotros. Solo en Él, Verbo del Padre, el mensaje y el mensajero coinciden en el misterio de la Encarnación, que nos preparamos a celebrar con alegría y esperanza en este mes de diciembre.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "cita_destacada",
+          "texto": "Preparen el camino del Señor, allanen sus senderos.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Esta Palabra de Vida nos invita a esperar al Señor no de forma pasiva sino activa. Aquel que dijo de sí mismo: “Yo soy el Camino” (Jn 14, 6) nos llama a colaborar en su venida retirando en nosotros y a nuestro alrededor los obstáculos que pueden impedirla: “los que pone nuestro modo de ver limitado, nuestra débil voluntad. Hay que tener el valor de elegir entre un camino nuestro y el suyo para nosotros, entre nuestra voluntad y la de Él, entre un plan ideado por nosotros y el plan concebido por su amor omnipotente”.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comprometernos a retirar los obstáculos en las sendas que llevan a la justicia social, al bien común, a la reconciliación y a la paz entre los pueblos y las personas significa preparar de modo concreto el camino al Señor, allanarle el sendero para que muchos puedan conocerlo.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "cita_destacada",
+          "texto": "Preparen el camino del Señor, allanen sus senderos.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Son múltiples las sendas por las que nos alcanza: Dios nunca se repite. Pero es sobre todo en el amor al prójimo donde nos indica un camino privilegiado para encontrarnos con Él: “En verdad les digo que cuanto hicieron a uno de estos hermanos míos más pequeños, a mí me lo hicieron” (Mt 25, 40).",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "reflexion_autor",
+          "texto": "Por eso Chiara Lubich puede afirmar: “Para nosotros el hermano es ese sacramento, por así decir, que nos lleva a Dios”; y también: “Para nosotros amar al hermano es encontrar a Dios; recorrer el ‘camino del hermano’ es alcanzar al Señor”.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": "C. LUBICH, C. (ed. F. Gillet) 2016. El amor al hermano. Buenos Aires: Ciudad Nueva, p. 75."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entonces, allanar el camino para favorecer el encuentro con el hermano significa apartar “rencores hacia familiares o conocidos, prejuicios raciales, indiferencia ante las necesidades de quien está cerca, faltas de atención y de amor en la familia…”.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Intentemos hacerlo: veremos realizarse en nuestra vida la profecía de un encuentro con Dios renovado.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "cita_destacada",
+          "texto": "Preparen el camino del Señor, allanen sus senderos.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hace un tiempo que un grupo de jóvenes brasileños decidió trabajar por un mundo más unido. Cada dos semanas se reúnen para contarse cómo cada uno de ellos ha intentado vivir las palabras del Evangelio.",
+          "referencia": "",
+          "titulo": "",
+          "fuente": ""
+        },
+        {
+          "tipo": "experiencia",
+          "texto": "Un día, en clase, la profesora preguntó quién quería sentarse al lado de Beatriz, una chica muy pobre que suele ir desaliñada. Honestamente, nadie quería. También a mí me costaba, porque sabía que supondría ayudarla a hacer las tareas y preocuparme por ella de modo especial. Pero dentro de mí sentía que Jesús me empujaba a hacerlo. Así que, con un poco de esfuerzo, dije que sí. Desde aquel momento sentí una alegría especial y vi brillar la felicidad también en el corazón de Beatriz",
+          "referencia": "",
+          "titulo": "Una del grupo, Camila, nos cuenta",
+          "fuente": ""
+        }
+      ],
+      "autor": "Claudio Cianfaglioni y el equipo de la Palabra de Vida",
+      "audioUrl": "https://ciudadnueva.com.ar/wp-content/uploads/2026/11/PdV-Diciembre-2026.mp3",
+      "estado": "publicado",
+      "fechaCreacion": {
+        "_seconds": 1796143189,
+        "_nanoseconds": 205000000
+      },
+      "fechaActualizacion": {
+        "_seconds": 1796143374,
+        "_nanoseconds": 795000000
+      },
+      "fechaPublicacion": {
+        "_seconds": 1796143189,
+        "_nanoseconds": 205000000
       }
     }
   ]
