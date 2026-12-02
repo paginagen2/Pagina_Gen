@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 416,
+  "total": 417,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1796182025764",
+      "titulo": "SER COMPASIVOS",
+      "fecha": "02/12/2026",
+      "reflexion": "Ser compasivo es aprender a mirar al otro con los ojos del corazón. Es percibir el dolor que no siempre se manifiesta con palabras, comprender las fragilidades humanas y ofrecer presencia y acogida.\nJesús nos muestra que la verdadera compasión nace de un amor que no permanece indiferente, sino que se transforma en servicio y entrega.\nSer compasivo es elegir la sensibilidad, la misericordia y la fraternidad. Es reconocer que todos cargamos heridas y que, en algún momento, también necesitaremos de la comprensión y del cuidado de los demás.\nSer compasivo es permitir que el dolor del otro toque nuestro corazón y despierte en nosotros el deseo de hacer el bien."
+    },
     {
       "id": "pasapalabra_1796088820319",
       "titulo": "IR MÁS ALLÁ DE LAS APARIENCIAS",
@@ -34,12 +40,6 @@
       "titulo": "CULTIVAR LA CONFIANZA",
       "fecha": "27/11/2026",
       "reflexion": "Cultivar la confianza significa creer que cada persona tiene algo bueno, incluso cuando sus fragilidades y limitaciones se hacen evidentes.\nEs necesario vencer el miedo a la decepción, cumplir la palabra dada y demostrar, con actitudes concretas, que el otro puede contar con nosotros. Cuando nos equivocamos, reconocer nuestras fallas y pedir perdón ayuda a fortalecer los lazos que nos unen.\nEn nuestras familias, amistades y comunidades, estamos llamados a crear entornos donde todos se sientan acogidos, valorados y libres para ser quienes son.\nQue nuestras palabras transmitan sinceridad, nuestras actitudes inspiren seguridad y nuestro amor ayude a hacer brotar la confianza allí donde haya duda o desánimo."
-    },
-    {
-      "id": "pasapalabra_1795729072397",
-      "titulo": "SABER RENUNCIAR",
-      "fecha": "26/11/2026",
-      "reflexion": "Saber renunciar a nuestra idea para mantener la concordia o porque la idea del otro es mejor. Es necesario tener mucha humildad para vivir de esta manera. Cuando logro vivir así, es como si me liberara de mí mismo. Como si consiguiera lo más difícil de hacer: renunciar al propio “yo”.\nPara mantener el amor entre nosotros, debo saber dar mi pensamiento o renunciar a ello.\nMi propósito es amar en la medida en que Jesús amó. Y él dio su propia vida. Delante de esto, renunciar a mi pensamiento es muy poco. No me cuesta nada si el beneficio es mantener la caridad recíproca.\nJesús dijo que quien quiera seguirlo debe renunciar a sí mismo. (Cf. Mt. 16,24)\nSaber renunciar por amor. No por miedo, por imposición o coacción, sino por amor."
     }
   ]
 }
