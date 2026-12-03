@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 417,
+  "total": 418,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1796273135037",
+      "titulo": "ABRAZAR LAS FRAGILIDADES",
+      "fecha": "03/12/2026",
+      "reflexion": "Abrazar nuestras fragilidades es reconocer, con humildad y serenidad, que no somos perfectos y que no necesitamos tener todas las respuestas, ni ser fuertes todo el tiempo.\nReconocer nuestras fragilidades es el primer paso para conocernos mejor, crecer interiormente y aprender a aceptarnos a nosotros mismos y a los demás.\nAbrazar las fragilidades de los otros exige aún más delicadeza. Significa acoger sin juzgar y ofrecer ayuda sin humillar. Es darse cuenta de que, detrás de cada comportamiento, puede existir un dolor que desconocemos.\nCuando dejamos de exigirnos perfección a nosotros mismos y a los demás, abrimos espacio para una vida más ligera, auténtica y fraterna."
+    },
     {
       "id": "pasapalabra_1796182025764",
       "titulo": "SER COMPASIVOS",
@@ -34,12 +40,6 @@
       "titulo": "ALEJARSE DEL MAL",
       "fecha": "28/11/2026",
       "reflexion": "Alejarse del mal es la elección de apartar del corazón todo aquello que nos impide amar, perdonar y construir relaciones fraternas.\nNo se trata de alejarse de las personas que se equivocan, sino de rechazar aquello que hiere la dignidad humana y destruye la unión. Es saber decir no a la injusticia, a la mentira, a la envidia y al egoísmo, sin dejar de acoger y respetar a quien piensa o actúa de manera diferente a la nuestra.\nEsta elección exige humildad y valentía. Cuando nos esforzamos por no responder al odio con odio, a la agresividad con agresividad o a la indiferencia con indiferencia, abrimos espacio para que el bien prevalezca."
-    },
-    {
-      "id": "pasapalabra_1795744091550",
-      "titulo": "CULTIVAR LA CONFIANZA",
-      "fecha": "27/11/2026",
-      "reflexion": "Cultivar la confianza significa creer que cada persona tiene algo bueno, incluso cuando sus fragilidades y limitaciones se hacen evidentes.\nEs necesario vencer el miedo a la decepción, cumplir la palabra dada y demostrar, con actitudes concretas, que el otro puede contar con nosotros. Cuando nos equivocamos, reconocer nuestras fallas y pedir perdón ayuda a fortalecer los lazos que nos unen.\nEn nuestras familias, amistades y comunidades, estamos llamados a crear entornos donde todos se sientan acogidos, valorados y libres para ser quienes son.\nQue nuestras palabras transmitan sinceridad, nuestras actitudes inspiren seguridad y nuestro amor ayude a hacer brotar la confianza allí donde haya duda o desánimo."
     }
   ]
 }
