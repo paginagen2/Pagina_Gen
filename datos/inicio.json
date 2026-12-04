@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-03",
-  "generadoEn": "2026-12-03T10:27:57.716Z",
+  "fechaGeneracion": "2026-12-04",
+  "generadoEn": "2026-12-04T04:06:01.535Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1796273135037",
-    "titulo": "ABRAZAR LAS FRAGILIDADES",
-    "fecha": "03/12/2026",
+    "id": "pasapalabra_1796356862970",
+    "titulo": "TENER CONFIANZA",
+    "fecha": "04/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1776048000945",
-    "titulo": "¡Confíen, yo he vencido al mundo!",
+    "id": "meditacion_1777043704373",
+    "titulo": "Volver a comenzar siempre",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
