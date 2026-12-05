@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-04",
-  "generadoEn": "2026-12-04T04:06:01.535Z",
+  "fechaGeneracion": "2026-12-05",
+  "generadoEn": "2026-12-05T11:44:38.052Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -12,15 +12,10 @@
     "textoEnlace": "Descargar actualización"
   },
   "frase": "\"Que todos sean uno\"",
-  "pasapalabra": {
-    "id": "pasapalabra_1796356862970",
-    "titulo": "TENER CONFIANZA",
-    "fecha": "04/12/2026",
-    "href": "pasapalabra/pasapalabra_de_hoy.html"
-  },
+  "pasapalabra": null,
   "meditacion": {
-    "id": "meditacion_1777043704373",
-    "titulo": "Volver a comenzar siempre",
+    "id": "meditaciones_1777052934958_w9vijuidp",
+    "titulo": "\"Señor...\"",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
