@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
-  "fecha": "2026-12-07",
-  "generadoEn": "2026-12-07T13:03:40.673Z",
-  "pasapalabra": null
+  "fecha": "2026-12-08",
+  "generadoEn": "2026-12-08T14:11:45.945Z",
+  "pasapalabra": {
+    "id": "pasapalabra_1796703630632",
+    "titulo": "¡NO TEMAS!",
+    "fecha": "08/12/2026",
+    "reflexion": "Existen técnicas terapéuticas que nos ayudan a superar muchos temores que son solo producto de nuestra imaginación. Hay una que es infalible: la técnica del amor.\nAmar significa salir de uno mismo y pensar en el otro. Casi sin darnos cuenta, superamos muchos de nuestros miedos porque nuestra mente está ocupada en algo más importante que ellos: con el amor al prójimo.\nIncluso cuando el miedo es real, debido a una situación concreta, el amor nos da paz y serenidad para resolver el problema; porque quien ama, ve. Ve la solución, no el problema.\nAnte cualquier circunstancia problemática, podemos reflexionar primero sobre cómo podemos amar más y mejor. Después, sin duda, encontraremos la luz necesaria para resolver cualquier dificultad. El amor lo vence todo; vence cualquier temor."
+  }
 }

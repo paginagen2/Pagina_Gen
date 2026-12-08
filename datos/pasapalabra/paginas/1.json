@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 421,
+  "total": 422,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1796703630632",
+      "titulo": "¡NO TEMAS!",
+      "fecha": "08/12/2026",
+      "reflexion": "Existen técnicas terapéuticas que nos ayudan a superar muchos temores que son solo producto de nuestra imaginación. Hay una que es infalible: la técnica del amor.\nAmar significa salir de uno mismo y pensar en el otro. Casi sin darnos cuenta, superamos muchos de nuestros miedos porque nuestra mente está ocupada en algo más importante que ellos: con el amor al prójimo.\nIncluso cuando el miedo es real, debido a una situación concreta, el amor nos da paz y serenidad para resolver el problema; porque quien ama, ve. Ve la solución, no el problema.\nAnte cualquier circunstancia problemática, podemos reflexionar primero sobre cómo podemos amar más y mejor. Después, sin duda, encontraremos la luz necesaria para resolver cualquier dificultad. El amor lo vence todo; vence cualquier temor."
+    },
     {
       "id": "pasapalabra_1796533977222",
       "titulo": "CONVERTIRSE",
@@ -34,12 +40,6 @@
       "titulo": "SER COMPASIVOS",
       "fecha": "02/12/2026",
       "reflexion": "Ser compasivo es aprender a mirar al otro con los ojos del corazón. Es percibir el dolor que no siempre se manifiesta con palabras, comprender las fragilidades humanas y ofrecer presencia y acogida.\nJesús nos muestra que la verdadera compasión nace de un amor que no permanece indiferente, sino que se transforma en servicio y entrega.\nSer compasivo es elegir la sensibilidad, la misericordia y la fraternidad. Es reconocer que todos cargamos heridas y que, en algún momento, también necesitaremos de la comprensión y del cuidado de los demás.\nSer compasivo es permitir que el dolor del otro toque nuestro corazón y despierte en nosotros el deseo de hacer el bien."
-    },
-    {
-      "id": "pasapalabra_1796088820319",
-      "titulo": "IR MÁS ALLÁ DE LAS APARIENCIAS",
-      "fecha": "01/12/2026",
-      "reflexion": "Las cosas siempre van más allá de lo que nuestros ojos pueden ver.\nSi nos centramos únicamente en el exterior, podemos pasar por alto la profundidad y la verdadera naturaleza de lo que estamos observando.\nCada persona posee un mundo interior que no es inmediatamente visible.\nAdemás, en las interacciones humanas, es fundamental mirar más allá de las apariencias. Alguien puede parecer alegre, pero cargar con tristeza y desafíos. O puede parecer distante, cuando en realidad necesita apoyo y comprensión.\nPor ello, vale la pena desarrollar la capacidad de ver más allá de lo superficial, buscando siempre la profundidad, la verdad y la esencia de todo lo que nos rodea.\nUn abrazo,"
     }
   ]
 }
