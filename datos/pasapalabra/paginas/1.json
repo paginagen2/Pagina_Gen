@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 422,
+  "total": 423,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1796782155791",
+      "titulo": "MANSOS Y HUMILDES DE CORAZÓN",
+      "fecha": "09/12/2026",
+      "reflexion": "La mansedumbre y la humildad son dos características destacadas de la personalidad de Jesús.\nCuando aprendemos a practicarlas, logramos decir siempre la verdad sin herir al otro y sin faltar a la caridad; aprendemos a expresar nuestra opinión sin humillar a las personas; aprendemos a respetar y valorar la opinión de los demás.\nLa humildad nos enseña que Dios es nuestra única fuerza y que nosotros somos un don los unos para los otros.\nEn las bienaventuranzas, Jesús hace una gran promesa a los mansos: serán los herederos de la tierra. Y a los humildes, los limpios de corazón, les promete que verán a Dios.\n“Aprendan de mí, porque soy paciente y humilde de corazón” (Mt. 11, 29)"
+    },
     {
       "id": "pasapalabra_1796703630632",
       "titulo": "¡NO TEMAS!",
@@ -34,12 +40,6 @@
       "titulo": "ABRAZAR LAS FRAGILIDADES",
       "fecha": "03/12/2026",
       "reflexion": "Abrazar nuestras fragilidades es reconocer, con humildad y serenidad, que no somos perfectos y que no necesitamos tener todas las respuestas, ni ser fuertes todo el tiempo.\nReconocer nuestras fragilidades es el primer paso para conocernos mejor, crecer interiormente y aprender a aceptarnos a nosotros mismos y a los demás.\nAbrazar las fragilidades de los otros exige aún más delicadeza. Significa acoger sin juzgar y ofrecer ayuda sin humillar. Es darse cuenta de que, detrás de cada comportamiento, puede existir un dolor que desconocemos.\nCuando dejamos de exigirnos perfección a nosotros mismos y a los demás, abrimos espacio para una vida más ligera, auténtica y fraterna."
-    },
-    {
-      "id": "pasapalabra_1796182025764",
-      "titulo": "SER COMPASIVOS",
-      "fecha": "02/12/2026",
-      "reflexion": "Ser compasivo es aprender a mirar al otro con los ojos del corazón. Es percibir el dolor que no siempre se manifiesta con palabras, comprender las fragilidades humanas y ofrecer presencia y acogida.\nJesús nos muestra que la verdadera compasión nace de un amor que no permanece indiferente, sino que se transforma en servicio y entrega.\nSer compasivo es elegir la sensibilidad, la misericordia y la fraternidad. Es reconocer que todos cargamos heridas y que, en algún momento, también necesitaremos de la comprensión y del cuidado de los demás.\nSer compasivo es permitir que el dolor del otro toque nuestro corazón y despierte en nosotros el deseo de hacer el bien."
     }
   ]
 }
