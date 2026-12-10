@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-09",
-  "generadoEn": "2026-12-09T16:22:49.497Z",
+  "fechaGeneracion": "2026-12-10",
+  "generadoEn": "2026-12-10T17:57:11.482Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1796782155791",
-    "titulo": "MANSOS Y HUMILDES DE CORAZÓN",
-    "fecha": "09/12/2026",
+    "id": "pasapalabra_1796906371964",
+    "titulo": "TUTELAR LOS DERECHOS DE CADA PERSONA",
+    "fecha": "10/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1777044095236",
-    "titulo": "El dolor",
+    "id": "meditacion_1776044353106",
+    "titulo": "El hábito de los cristianos",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
