@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-10",
-  "generadoEn": "2026-12-10T17:57:11.482Z",
+  "fechaGeneracion": "2026-12-11",
+  "generadoEn": "2026-12-11T19:18:47.765Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1796906371964",
-    "titulo": "TUTELAR LOS DERECHOS DE CADA PERSONA",
-    "fecha": "10/12/2026",
+    "id": "pasapalabra_1796981276811",
+    "titulo": "SABER CONFORMARSE",
+    "fecha": "11/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1776044353106",
-    "titulo": "El hábito de los cristianos",
+    "id": "meditaciones_1777056371551_a6vhuawii",
+    "titulo": "Santa Catalina",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {

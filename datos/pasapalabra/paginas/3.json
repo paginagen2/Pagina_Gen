@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 3,
   "tamanioPagina": 6,
-  "total": 424,
+  "total": 425,
   "siguientePagina": 4,
   "items": [
+    {
+      "id": "pasapalabra_1795837027071",
+      "titulo": "ALEJARSE DEL MAL",
+      "fecha": "28/11/2026",
+      "reflexion": "Alejarse del mal es la elección de apartar del corazón todo aquello que nos impide amar, perdonar y construir relaciones fraternas.\nNo se trata de alejarse de las personas que se equivocan, sino de rechazar aquello que hiere la dignidad humana y destruye la unión. Es saber decir no a la injusticia, a la mentira, a la envidia y al egoísmo, sin dejar de acoger y respetar a quien piensa o actúa de manera diferente a la nuestra.\nEsta elección exige humildad y valentía. Cuando nos esforzamos por no responder al odio con odio, a la agresividad con agresividad o a la indiferencia con indiferencia, abrimos espacio para que el bien prevalezca."
+    },
     {
       "id": "pasapalabra_1795744091550",
       "titulo": "CULTIVAR LA CONFIANZA",
@@ -34,12 +40,6 @@
       "titulo": "PRESCINDIR DE LO QUE NO ES NECESARIO",
       "fecha": "24/11/2026",
       "reflexion": "Prescindir de lo que no es necesario, es comprender que no todo lo que queremos tener necesitamos poseer, ni  todo lo que deseamos hacer necesitamos llevar a cabo, ni toda discusión merece nuestra energía.\nA veces, es necesario abandonar el orgullo para dar espacio al diálogo, dejar de lado el resentimiento para permitir el perdón, y renunciar a la necesidad de tener siempre la razón, con el fin de construir comunión con todos.\nJesús nos enseña a no depositar nuestra seguridad en los bienes materiales, sino a buscar, ante todo, lo que permanece: el amor, la justicia, la misericordia y la fraternidad.\nNo podemos permitir que las cosas ocupen el lugar de las personas, que las preocupaciones ahoguen la esperanza, o que nuestros deseos nos impidan estar agradecidos por todo lo que tenemos y somos.\nUn abrazo,"
-    },
-    {
-      "id": "pasapalabra_1795448000879",
-      "titulo": "DAR CON GENEROSIDAD",
-      "fecha": "23/11/2026",
-      "reflexion": "Quien da con generosidad aleja de sí muchos pecados: la envidia y, al mismo tiempo, la codicia, porque solo piensa en dar; la soberbia, porque actúa siempre con una actitud de servicio; la avaricia, porque su deseo es tener para compartir; el egoísmo, por ser precisamente su opuesto; la ira, porque solo piensa en el bien del otro.\nQuien es generoso irradia el bien, pues actúa movido por el amor.\nLa generosidad se manifiesta en un gesto sencillo como regalar una sonrisa o un buen día, como en entregar sus propios bienes a los pobres.\nLa generosidad no es algo cuantitativo; es algo que va de corazón a corazón. Por eso, la irradiación del bien que viene de la generosidad es silenciosa, pero eficaz.\nHacer el bien, siendo generoso. Eso es lo que Dios quiere de cada uno de nosotros en este día."
     }
   ]
 }
