@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-11",
-  "generadoEn": "2026-12-11T19:18:47.765Z",
+  "fechaGeneracion": "2026-12-12",
+  "generadoEn": "2026-12-12T17:57:51.277Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1796981276811",
-    "titulo": "SABER CONFORMARSE",
-    "fecha": "11/12/2026",
+    "id": "pasapalabra_1797046691816",
+    "titulo": "RECONOCER LA VERDAD",
+    "fecha": "12/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditaciones_1777056371551_a6vhuawii",
-    "titulo": "Santa Catalina",
+    "id": "meditacion_1776046456783",
+    "titulo": "Construir un frente compacto",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
