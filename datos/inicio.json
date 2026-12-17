@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-16",
-  "generadoEn": "2026-12-16T03:50:22.403Z",
+  "fechaGeneracion": "2026-12-17",
+  "generadoEn": "2026-12-17T09:36:08.833Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1797380955460",
-    "titulo": "SABER RECONOCER LOS SIGNOS DEL BIEN",
-    "fecha": "16/12/2026",
+    "id": "pasapalabra_1797480688890",
+    "titulo": "VALORAR LAS PROPIAS RAÍCES",
+    "fecha": "17/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1776048562369",
-    "titulo": "Estamos en camino",
+    "id": "meditaciones_1777056371423_l2yp8qsxi",
+    "titulo": "Mortificación",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
