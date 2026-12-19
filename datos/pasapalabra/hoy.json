@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
-  "fecha": "2026-12-18",
-  "generadoEn": "2026-12-18T09:24:05.264Z",
-  "pasapalabra": null
+  "fecha": "2026-12-19",
+  "generadoEn": "2026-12-19T09:01:34.586Z",
+  "pasapalabra": {
+    "id": "pasapalabra_1797650261658",
+    "titulo": "CREER EN EL AMOR",
+    "fecha": "19/12/2026",
+    "reflexion": "Quien cree en el amor experimenta la profundidad y la riqueza de la vida.\nEl amor nos hace creer en nosotros mismos y en la bondad humana; en una conexión que no es solo emocional, sino un estilo de vida que valora a cada persona en su intimidad y vulnerabilidad.\nQuien cree en el amor difunde comprensión, perdón y gratitud; reparte felicidad y satisfacción por donde pasa; procura tener un corazón abierto y receptivo, que acoge a todos con sinceridad.\nCreamos en el amor, tratando siempre de inspirar y motivar a los demás a experimentar su fuerza transformadora.\nCreamos en el amor y él se manifestará en nuestras vidas."
+  }
 }
