@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-19",
-  "generadoEn": "2026-12-19T09:01:34.586Z",
+  "fechaGeneracion": "2026-12-20",
+  "generadoEn": "2026-12-20T09:14:01.780Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1797650261658",
-    "titulo": "CREER EN EL AMOR",
-    "fecha": "19/12/2026",
+    "id": "pasapalabra_1797735195239",
+    "titulo": "SOLIDARIDAD CON TODOS",
+    "fecha": "20/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditaciones_1777056372046_sqk51ai2h",
-    "titulo": "Los ateos",
+    "id": "meditaciones_1777055697439_hjp9bh7n8",
+    "titulo": "La meta",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
