@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
-  "fecha": "2026-12-21",
-  "generadoEn": "2026-12-21T10:22:19.691Z",
-  "pasapalabra": null
+  "fecha": "2026-12-22",
+  "generadoEn": "2026-12-22T10:00:25.238Z",
+  "pasapalabra": {
+    "id": "pasapalabra_1797912057730",
+    "titulo": "BUSCAR LA JUSTICIA",
+    "fecha": "22/12/2026",
+    "reflexion": "Buscar la justicia significa no aceptar las desigualdades y no permanecer indiferente ante el sufrimiento de los demás.\nJesús no se limita a cumplir normas ni a condenar conductas; se acerca a los excluidos, acoge a los marginados y devuelve la dignidad a los despreciados.\nJesús nos invita a tener hambre y sed de justicia (cf. Mt. 5,6). Esto exije valentía para reconocer nuestros errores, superar prejuicios, reparar el mal cometido y defender los derechos de cada persona.\nBuscar la justicia también significa hacer nuestro el dolor de quienes sufren, estar al lado de los más vulnerables y trabajar para que nadie sea privado de las condiciones necesarias para vivir con dignidad."
+  }
 }

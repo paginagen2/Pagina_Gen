@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-21",
-  "generadoEn": "2026-12-21T10:22:19.691Z",
+  "fechaGeneracion": "2026-12-22",
+  "generadoEn": "2026-12-22T10:00:25.238Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -12,10 +12,15 @@
     "textoEnlace": "Descargar actualización"
   },
   "frase": "\"Que todos sean uno\"",
-  "pasapalabra": null,
+  "pasapalabra": {
+    "id": "pasapalabra_1797912057730",
+    "titulo": "BUSCAR LA JUSTICIA",
+    "fecha": "22/12/2026",
+    "href": "pasapalabra/pasapalabra_de_hoy.html"
+  },
   "meditacion": {
-    "id": "meditaciones_1777052934471_aa25oyo2b",
-    "titulo": "Potencialmente cristiano",
+    "id": "meditacion_1775879994919",
+    "titulo": "Potencia apostólica",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
