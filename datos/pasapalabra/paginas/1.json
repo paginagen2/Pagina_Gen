@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 436,
+  "total": 437,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1797997866497",
+      "titulo": "ALEGRARSE CON LOS QUE SE ALEGRAN",
+      "fecha": "23/12/2026",
+      "reflexion": "Así como sabemos que es bueno llorar con quien llora, debemos, del mismo modo, alegrarnos con quien se alegra. Compartirlo todo: alegrías y dolores.\nSi queremos amar a Dios, debemos amar al hermano, compartiendo su alegría, sus logros y su esfuerzo recompensado, dándole sentido a sus victorias.\nCompartir la alegría del otro no es solo una celebración. Es algo mucho más profundo. Es participar de su vida por amor a Dios, abriendo el camino para que, juntos, alcancemos la alegría plena."
+    },
     {
       "id": "pasapalabra_1797912057730",
       "titulo": "BUSCAR LA JUSTICIA",
@@ -34,12 +40,6 @@
       "titulo": "EL MUNDO: UNA CASA COMÚN",
       "fecha": "18/12/2026",
       "reflexion": "El mundo que habitamos no nos pertenece solo a nosotros. Es una casa común, una herencia que hemos recibido y que estamos llamados a preservar con responsabilidad.\nCada gesto, por pequeño que parezca, como separar los residuos reciclables, ahorrar agua o plantar un árbol, contribuye a la construcción de una casa común más saludable y armoniosa.\nEl cuidado del medio ambiente refleja también la armonía interior de quien reconoce que todo está interconectado. Al cuidar la naturaleza, cuidamos también de nosotros mismos y a de la humanidad en su conjunto. Es un llamado a la sencillez, al respeto y a la gratitud, pues la creación es expresión de la belleza y de la generosidad de Dios."
-    },
-    {
-      "id": "pasapalabra_1797480688890",
-      "titulo": "VALORAR LAS PROPIAS RAÍCES",
-      "fecha": "17/12/2026",
-      "reflexion": "Valorar las propias raíces es reconocer, con gratitud, que nuestra historia no comienza con nosotros. Somos fruto de un camino hecho de encuentros, elecciones, sacrificios, alegrías y también sufrimientos.\nEl Evangelio nos enseña a mirar nuestras raíces con amor y misericordia. Valorar las propias raíces significa, por tanto, reconocer el bien que hemos recibido, perdonar las heridas del pasado y acoger nuestra historia sin resentimientos ni idealizaciones. Significa también transmitir una herencia de amor, fe, solidaridad y fraternidad.\nNo se trata solo de mirar hacia atrás, sino de convertir nuestras raíces en un punto de partida para construir un futuro más humano y más impregnado de amor verdadero.\nProcuremos vivir con gratitud por nuestra historia, sin olvidar que nuestra identidad más profunda reside en el hecho de ser hijos de Dios y hermanos de todos."
     }
   ]
 }
