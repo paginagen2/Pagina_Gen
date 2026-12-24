@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-23",
-  "generadoEn": "2026-12-23T09:47:55.291Z",
+  "fechaGeneracion": "2026-12-24",
+  "generadoEn": "2026-12-24T10:04:52.576Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1797997866497",
-    "titulo": "ALEGRARSE CON LOS QUE SE ALEGRAN",
-    "fecha": "23/12/2026",
+    "id": "pasapalabra_1798085716645",
+    "titulo": "CENTRARSE EN LO ESENCIAL",
+    "fecha": "24/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditaciones_1777056372903_z1o6wkjih",
-    "titulo": "Conviene",
+    "id": "meditacion_1775916384510",
+    "titulo": "La unión con Dios",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {

@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 2,
   "tamanioPagina": 6,
-  "total": 437,
+  "total": 438,
   "siguientePagina": 3,
   "items": [
+    {
+      "id": "pasapalabra_1797626055902",
+      "titulo": "EL MUNDO: UNA CASA COMÚN",
+      "fecha": "18/12/2026",
+      "reflexion": "El mundo que habitamos no nos pertenece solo a nosotros. Es una casa común, una herencia que hemos recibido y que estamos llamados a preservar con responsabilidad.\nCada gesto, por pequeño que parezca, como separar los residuos reciclables, ahorrar agua o plantar un árbol, contribuye a la construcción de una casa común más saludable y armoniosa.\nEl cuidado del medio ambiente refleja también la armonía interior de quien reconoce que todo está interconectado. Al cuidar la naturaleza, cuidamos también de nosotros mismos y a de la humanidad en su conjunto. Es un llamado a la sencillez, al respeto y a la gratitud, pues la creación es expresión de la belleza y de la generosidad de Dios."
+    },
     {
       "id": "pasapalabra_1797480688890",
       "titulo": "VALORAR LAS PROPIAS RAÍCES",
@@ -34,12 +40,6 @@
       "titulo": "DAR TESTIMONIO DEL AMOR",
       "fecha": "13/12/2026",
       "reflexion": "Dar testimonio del amor es tener, en la vida cotidiana, gestos silenciosos de bondad, miradas que dicen más que las palabras y actos de sacrificio que revelan el verdadero significado de preocuparse por el otro.\nEl amor se manifiesta de formas inesperadas: en el abrazo a un amigo en sus momentos difíciles, en la paciencia de una madre al enseñarle algo a su hijo por décima vez, en el respeto entre quienes no están de acuerdo, pero aun así se escuchan.\nDar testimonio del amor es saber que este no reside solo en los grandes gestos, sino principalmente en las pequeñas actitudes que pasan casi desapercibidas.\nEste testimonio nos recuerda que el amor es real, que es posible y que, al darnos cuenta de que podemos dar testimonio de él, nos volvemos capaces de difundirlo aún más."
-    },
-    {
-      "id": "pasapalabra_1797046691816",
-      "titulo": "RECONOCER LA VERDAD",
-      "fecha": "12/12/2026",
-      "reflexion": "“Conocerán la verdad y la verdad los hará libres” (Jn. 8,32). Reconocer la verdad es acoger la realidad con el corazón abierto, admitir nuestros errores y tener la disposición de recomenzar. Es también saber escuchar al otro, sin prejuicios.\nLa verdad, sin embargo, no debe utilizarse como un arma para herir, sino como un camino para construir relaciones auténticas, sostenidas por el amor y el respeto. Cuando vivimos en la verdad, nuestras palabras y actitudes se vuelven coherentes, y nuestra presencia transmite confianza.\nQue Jesús, Camino, Verdad y Vida, nos ayude a buscar la verdad con sinceridad y a dar testimonio de ella siempre con amor."
     }
   ]
 }
