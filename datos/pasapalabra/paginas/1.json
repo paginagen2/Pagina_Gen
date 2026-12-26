@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 439,
+  "total": 440,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1798258349962",
+      "titulo": "PERSEVERAR",
+      "fecha": "26/12/2026",
+      "reflexion": "Perseverar significa no permitir que el desánimo, las decepciones o los obstáculos apaguen la esperanza y debiliten nuestro compromiso con el bien.\nJesús nos enseña a perseverar en el amor. Su vida fue una entrega constante, incluso ante la incomprensión, el sufrimiento y la cruz. Él no renunció a amar, a acoger y a confiar en el plan del Padre.\nNo siempre veremos los frutos de nuestro esfuerzo, pero cada gesto de amor, cada acto de fraternidad y cada paso hacia los demás tiene su valor.\nSepamos perseverar sin perder la alegría, recomenzar sin desanimarnos y amar sin poner condiciones. Al fin y al cabo, quien permanece en el amor, permanece en Dios."
+    },
     {
       "id": "pasapalabra_1798159459369",
       "titulo": "CONSTRUIR RELACIONES CREATIVAS",
@@ -34,12 +40,6 @@
       "titulo": "SERVIR",
       "fecha": "21/12/2026",
       "reflexion": "Servir es una disposición interior que nace del amor. Jesús nos mostró que la vida del cristiano no consiste en buscar ser servido, sino en servir, poniéndose a disposición de Dios y del prójimo.\nEl servicio no puede limitarse a las grandes obras, sino que se manifiesta en actitudes sencillas: ayudar a quien lo necesita, consolar a quien sufre, alentar a quien está desanimado.\nCuando servimos con amor, participamos en la misión de Jesús, convirtiéndonos en signos vivos de su presencia en el mundo.\nServir, por tanto, no es solo una opción de conducta, sino un llamado que da sentido a nuestra vida y nos acerca cada vez más al corazón de Dios."
-    },
-    {
-      "id": "pasapalabra_1797735195239",
-      "titulo": "SOLIDARIDAD CON TODOS",
-      "fecha": "20/12/2026",
-      "reflexion": "La solidaridad nace de la conciencia de que somos una sola familia humana, en la que la alegría de uno debe ser motivo de alegría para todos, y el sufrimiento del otro no puede dejar indiferente a nadie.\nJesús no elige a quién hacer el bien: acoge a los pobres, se acerca a los excluidos, sana a los enfermos y ofrece a todos la posibilidad de recomenzar. Ser solidarios significa aprender a mirar al otro con los ojos de Jesús, reconociendo en cada persona a un hermano o una hermana.\nLa parábola del buen samaritano nos recuerda que el prójimo no es solo aquel que pertenece a nuestro círculo de convivencia, sino todo aquel que encontremos por el camino y que necesite de nuestra presencia.\nSer solidarios con todos significa hacer del amor un estilo de vida.\nUn abrazo,"
     }
   ]
 }

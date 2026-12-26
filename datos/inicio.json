@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-25",
-  "generadoEn": "2026-12-25T10:12:50.418Z",
+  "fechaGeneracion": "2026-12-26",
+  "generadoEn": "2026-12-26T09:42:20.598Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1798159459369",
-    "titulo": "CONSTRUIR RELACIONES CREATIVAS",
-    "fecha": "25/12/2026",
+    "id": "pasapalabra_1798258349962",
+    "titulo": "PERSEVERAR",
+    "fecha": "26/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditaciones_1777259542465_gn7x5k12v",
-    "titulo": "Tengo un solo esposo sobre la Tierra",
+    "id": "meditaciones_1777056371678_pue4vc0w8",
+    "titulo": "Santa Teresa",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
