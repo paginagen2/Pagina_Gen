@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 440,
+  "total": 441,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1798340665237",
+      "titulo": "SER FAMILIA",
+      "fecha": "27/12/2026",
+      "reflexion": "Todos los días, y más de una vez al día, rezo el Padre Nuestro. Llamar a Dios “Padre” implica considerar a toda la humanidad como una sola familia; porque si Dios es mi Padre, también es el Padre de todos.\nSi esto es así, debo cambiar mi perspectiva y ver a cada persona con la que me encuentro durante el día como un verdadero hermano o hermana.\nToda y cualquier persona debe ser tratada como mi padre o mi madre, mi hijo o mi hija; en definitiva, como mi propia familia.\nCuidar de todos sin distinción, servir a todos con alegría, amar a todos por deber.\nDonde no pueda llegar mi servicio, que llegue mi oración; donde no pueda llegar mi afecto, que llegue mi acción; donde no pueda estar presente personalmente, que llegue mi intención; pero, sobre todo, que llegue a todos mi amor."
+    },
     {
       "id": "pasapalabra_1798258349962",
       "titulo": "PERSEVERAR",
@@ -34,12 +40,6 @@
       "titulo": "BUSCAR LA JUSTICIA",
       "fecha": "22/12/2026",
       "reflexion": "Buscar la justicia significa no aceptar las desigualdades y no permanecer indiferente ante el sufrimiento de los demás.\nJesús no se limita a cumplir normas ni a condenar conductas; se acerca a los excluidos, acoge a los marginados y devuelve la dignidad a los despreciados.\nJesús nos invita a tener hambre y sed de justicia (cf. Mt. 5,6). Esto exije valentía para reconocer nuestros errores, superar prejuicios, reparar el mal cometido y defender los derechos de cada persona.\nBuscar la justicia también significa hacer nuestro el dolor de quienes sufren, estar al lado de los más vulnerables y trabajar para que nadie sea privado de las condiciones necesarias para vivir con dignidad."
-    },
-    {
-      "id": "pasapalabra_1797859243683",
-      "titulo": "SERVIR",
-      "fecha": "21/12/2026",
-      "reflexion": "Servir es una disposición interior que nace del amor. Jesús nos mostró que la vida del cristiano no consiste en buscar ser servido, sino en servir, poniéndose a disposición de Dios y del prójimo.\nEl servicio no puede limitarse a las grandes obras, sino que se manifiesta en actitudes sencillas: ayudar a quien lo necesita, consolar a quien sufre, alentar a quien está desanimado.\nCuando servimos con amor, participamos en la misión de Jesús, convirtiéndonos en signos vivos de su presencia en el mundo.\nServir, por tanto, no es solo una opción de conducta, sino un llamado que da sentido a nuestra vida y nos acerca cada vez más al corazón de Dios."
     }
   ]
 }
