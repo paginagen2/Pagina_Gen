@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 441,
+  "total": 442,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1798423496727",
+      "titulo": "ESCUCHAR LA VOZ INTERIOR",
+      "fecha": "28/12/2026",
+      "reflexion": "Nuestra voz interior es, muchas veces, la expresión de nuestra intuición. Escuchar esta guía interna puede ayudarnos a tomar decisiones más rápidas y acertadas.\nPara escuchar la voz interior, es necesario crear momentos de silencio y reflexión. La meditación, un paseo por la naturaleza o, simplemente, un tiempo a solas puede ayudar a despejar la mente y permitir que esta voz se vuelva más perceptible.\nEscuchar la voz interior puede ser fundamental en momentos de indecisión. Ella nos ayuda a discernir lo que realmente importa y a tomar decisiones que nos conducen por el camino correcto.\nEn definitiva, escuchar la voz interior es un acto de sabiduría. Ella nos guía hacia una vida más auténtica, alineada con nuestros verdaderos deseos y valores y, sobre todo, con la voluntad de Dios."
+    },
     {
       "id": "pasapalabra_1798340665237",
       "titulo": "SER FAMILIA",
@@ -34,12 +40,6 @@
       "titulo": "ALEGRARSE CON LOS QUE SE ALEGRAN",
       "fecha": "23/12/2026",
       "reflexion": "Así como sabemos que es bueno llorar con quien llora, debemos, del mismo modo, alegrarnos con quien se alegra. Compartirlo todo: alegrías y dolores.\nSi queremos amar a Dios, debemos amar al hermano, compartiendo su alegría, sus logros y su esfuerzo recompensado, dándole sentido a sus victorias.\nCompartir la alegría del otro no es solo una celebración. Es algo mucho más profundo. Es participar de su vida por amor a Dios, abriendo el camino para que, juntos, alcancemos la alegría plena."
-    },
-    {
-      "id": "pasapalabra_1797912057730",
-      "titulo": "BUSCAR LA JUSTICIA",
-      "fecha": "22/12/2026",
-      "reflexion": "Buscar la justicia significa no aceptar las desigualdades y no permanecer indiferente ante el sufrimiento de los demás.\nJesús no se limita a cumplir normas ni a condenar conductas; se acerca a los excluidos, acoge a los marginados y devuelve la dignidad a los despreciados.\nJesús nos invita a tener hambre y sed de justicia (cf. Mt. 5,6). Esto exije valentía para reconocer nuestros errores, superar prejuicios, reparar el mal cometido y defender los derechos de cada persona.\nBuscar la justicia también significa hacer nuestro el dolor de quienes sufren, estar al lado de los más vulnerables y trabajar para que nadie sea privado de las condiciones necesarias para vivir con dignidad."
     }
   ]
 }

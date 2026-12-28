@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-27",
-  "generadoEn": "2026-12-27T10:01:55.360Z",
+  "fechaGeneracion": "2026-12-28",
+  "generadoEn": "2026-12-28T11:09:31.050Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1798340665237",
-    "titulo": "SER FAMILIA",
-    "fecha": "27/12/2026",
+    "id": "pasapalabra_1798423496727",
+    "titulo": "ESCUCHAR LA VOZ INTERIOR",
+    "fecha": "28/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1777044110936",
-    "titulo": "El equilibrio de la humanidad",
+    "id": "meditaciones_1777056889661_n63477fss",
+    "titulo": "Trabajo de a dos",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
