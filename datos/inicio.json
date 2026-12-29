@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-28",
-  "generadoEn": "2026-12-28T11:09:31.050Z",
+  "fechaGeneracion": "2026-12-29",
+  "generadoEn": "2026-12-29T10:44:08.547Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1798423496727",
-    "titulo": "ESCUCHAR LA VOZ INTERIOR",
-    "fecha": "28/12/2026",
+    "id": "pasapalabra_1798512175570",
+    "titulo": "AMAR AL HERMANO",
+    "fecha": "29/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditaciones_1777056889661_n63477fss",
-    "titulo": "Trabajo de a dos",
+    "id": "meditacion_1777044131682",
+    "titulo": "Un nuevo florecer",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {

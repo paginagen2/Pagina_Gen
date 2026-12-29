@@ -2,9 +2,15 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 442,
+  "total": 443,
   "siguientePagina": 2,
   "items": [
+    {
+      "id": "pasapalabra_1798512175570",
+      "titulo": "AMAR AL HERMANO",
+      "fecha": "29/12/2026",
+      "reflexion": "Jesús no solo habló del amor: lo convirtió en el centro de su vida y de su misión.\nEl mandamiento nuevo: “Ámense los unos a los otros, como yo los he amado” (Jn. 13,34) nos invita a amar con la misma medida que Jesús.\nAmar al hermano significa reconocer en él la presencia de Cristo, especialmente en quienes sufren, en quienes son diferentes a nosotros o en quienes más necesitan ser aceptados.\nEste amor exige salir de nosotros mismos, abandonar el egoísmo y hacer del bien de los demás una prioridad. No se trata solo de amar a quienes nos aman, sino también de acoger a aquellos con quienes tenemos dificultades de convivencia.\nQue María, quien vivió plenamente la entrega a Dios y a los hermanos, nos ayude a hacer del amor nuestro estilo de vida."
+    },
     {
       "id": "pasapalabra_1798423496727",
       "titulo": "ESCUCHAR LA VOZ INTERIOR",
@@ -34,12 +40,6 @@
       "titulo": "CENTRARSE EN LO ESENCIAL",
       "fecha": "24/12/2026",
       "reflexion": "Pero, ¿qué es esencial en nuestra vida?\nEn el Evangelio de Lucas, capítulo 10, aparece el episodio en el que Jesús reprendió a Marta, que, extenuada por las tareas domésticas, se queja de su hermana María porque esta no la ayuda, ya que ha elegido escuchar a Jesús.\nAquí, el Evangelio no pretende mostrar dos tipos de personas, sino dos tipos de actitudes que todos podemos tener.\nLas preocupaciones y las ocupaciones pueden desviarnos de lo esencial, si no le colocamos en primer lugar.\nDios debe estar en primer lugar; el amor debe estar en primer lugar.\nDebemos tener presente lo esencial: el Reino de Dios y su justicia. Y todo lo demás se nos dará por añadidura. (Cf. Mt. 6,33)"
-    },
-    {
-      "id": "pasapalabra_1797997866497",
-      "titulo": "ALEGRARSE CON LOS QUE SE ALEGRAN",
-      "fecha": "23/12/2026",
-      "reflexion": "Así como sabemos que es bueno llorar con quien llora, debemos, del mismo modo, alegrarnos con quien se alegra. Compartirlo todo: alegrías y dolores.\nSi queremos amar a Dios, debemos amar al hermano, compartiendo su alegría, sus logros y su esfuerzo recompensado, dándole sentido a sus victorias.\nCompartir la alegría del otro no es solo una celebración. Es algo mucho más profundo. Es participar de su vida por amor a Dios, abriendo el camino para que, juntos, alcancemos la alegría plena."
     }
   ]
 }
