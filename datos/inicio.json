@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-29",
-  "generadoEn": "2026-12-29T10:44:08.547Z",
+  "fechaGeneracion": "2026-12-30",
+  "generadoEn": "2026-12-30T10:30:53.239Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1798512175570",
-    "titulo": "AMAR AL HERMANO",
-    "fecha": "29/12/2026",
+    "id": "pasapalabra_1798601727696",
+    "titulo": "MANTENER VIVA LA ESPERANZA",
+    "fecha": "30/12/2026",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1777044131682",
-    "titulo": "Un nuevo florecer",
+    "id": "meditacion_1777044148591",
+    "titulo": "\"Serán consolados\"",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
