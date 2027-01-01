@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "fechaGeneracion": "2026-12-31",
-  "generadoEn": "2026-12-31T10:32:35.197Z",
+  "fechaGeneracion": "2027-01-01",
+  "generadoEn": "2027-01-01T10:53:52.535Z",
   "android": {
     "versionCode": 8,
     "versionName": "1.5.2",
@@ -13,14 +13,14 @@
   },
   "frase": "\"Que todos sean uno\"",
   "pasapalabra": {
-    "id": "pasapalabra_1798689525006",
-    "titulo": "AGRADECIDOS POR LO RECIBIDO",
-    "fecha": "31/12/2026",
+    "id": "pasapalabra_1798775509832",
+    "titulo": "MANTENER VIVO EL SENTIMIENTO DE ADMIRACIÓN",
+    "fecha": "01/01/2027",
     "href": "pasapalabra/pasapalabra_de_hoy.html"
   },
   "meditacion": {
-    "id": "meditacion_1775879007639",
-    "titulo": "La audiencia con el Omnipotente",
+    "id": "meditaciones_1777052934214_g1dpgzd0l",
+    "titulo": "¿Por qué tememos?",
     "href": "meditacion/meditacion_diaria.html"
   },
   "palabraDeVida": {
