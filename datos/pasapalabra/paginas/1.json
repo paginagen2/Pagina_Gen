@@ -2,11 +2,17 @@
   "schemaVersion": 1,
   "pagina": 1,
   "tamanioPagina": 6,
-  "total": 446,
+  "total": 447,
   "siguientePagina": 2,
   "items": [
     {
-      "id": "pasapalabra_1798775509832",
+      "id": "pasapalabra_1798858077311",
+      "titulo": "BUSCAR LA VERDAD",
+      "fecha": "02/01/2027",
+      "reflexion": "Jesús dice: “La verdad los hará libres” (Jn. 8,32). Esta libertad nace de un corazón sincero, que no tiene miedo de reconocer la realidad y de dejarse transformar por ella.\nBuscar la verdad exige humildad para escuchar, apertura para acoger diferentes opiniones y responsabilidad al transmitir información. Significa también rechazar la mentira, la manipulación y todo aquello que hiera la dignidad de las personas.\nComo cristianos, estamos llamados no sólo a buscar la verdad, sino a dar testimonio de ella con amor. Porque la verdad, cuando es vivida en la caridad, no divide ni humilla: ilumina, une y construye la comunión."
+    },
+    {
+      "id": "pasapalabra_1798858055262",
       "titulo": "MANTENER VIVO EL SENTIMIENTO DE ADMIRACIÓN",
       "fecha": "01/01/2027",
       "reflexion": "Mantener vivo el sentimiento de admiración es aprender a mirar la vida con los ojos de quien descubre, cada día, algo nuevo y sorprendente.\nEl Evangelio nos invita a cultivar una mirada atenta y agradecida. Jesús sabía reconocer la belleza de las pequeñas cosas. Su mirada revelaba la presencia de Dios allí donde muchos solo veían lo cotidiano.\nEstamos llamados a recuperar esa capacidad de maravillarnos, porque reconocemos que no somos dueños de todo ni lo sabemos todo. El sentimiento de admiración nos ayuda a descubrir la presencia de Dios en las cosas más sencillas.\nQue nunca perdamos la capacidad de sorprendernos ante el amor que recibimos y que podemos ofrecer. Quien conserva vivo el sentimiento de admiración mantiene el corazón abierto para Dios, para los demás y para la belleza de cada nuevo día."
@@ -34,12 +40,6 @@
       "titulo": "ESCUCHAR LA VOZ INTERIOR",
       "fecha": "28/12/2026",
       "reflexion": "Nuestra voz interior es, muchas veces, la expresión de nuestra intuición. Escuchar esta guía interna puede ayudarnos a tomar decisiones más rápidas y acertadas.\nPara escuchar la voz interior, es necesario crear momentos de silencio y reflexión. La meditación, un paseo por la naturaleza o, simplemente, un tiempo a solas puede ayudar a despejar la mente y permitir que esta voz se vuelva más perceptible.\nEscuchar la voz interior puede ser fundamental en momentos de indecisión. Ella nos ayuda a discernir lo que realmente importa y a tomar decisiones que nos conducen por el camino correcto.\nEn definitiva, escuchar la voz interior es un acto de sabiduría. Ella nos guía hacia una vida más auténtica, alineada con nuestros verdaderos deseos y valores y, sobre todo, con la voluntad de Dios."
-    },
-    {
-      "id": "pasapalabra_1798340665237",
-      "titulo": "SER FAMILIA",
-      "fecha": "27/12/2026",
-      "reflexion": "Todos los días, y más de una vez al día, rezo el Padre Nuestro. Llamar a Dios “Padre” implica considerar a toda la humanidad como una sola familia; porque si Dios es mi Padre, también es el Padre de todos.\nSi esto es así, debo cambiar mi perspectiva y ver a cada persona con la que me encuentro durante el día como un verdadero hermano o hermana.\nToda y cualquier persona debe ser tratada como mi padre o mi madre, mi hijo o mi hija; en definitiva, como mi propia familia.\nCuidar de todos sin distinción, servir a todos con alegría, amar a todos por deber.\nDonde no pueda llegar mi servicio, que llegue mi oración; donde no pueda llegar mi afecto, que llegue mi acción; donde no pueda estar presente personalmente, que llegue mi intención; pero, sobre todo, que llegue a todos mi amor."
     }
   ]
 }
